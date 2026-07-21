@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sun001",
+    "category": "sunscreen",
+    "title": "Minimalist SPF 50 PA++++ Sunscreen",
+    "price": 399,
+    "specs": "SPF 50, PA++++, gel-based, non-comedogenic, fragrance-free",
+    "reviews_summary": "Users with oily and acne-prone skin report a matte finish with no white cast. Some mention it pills slightly under makeup. Generally praised for daily outdoor use and sports."
+  },
+  {
+    "id": "sun002",
+    "category": "sunscreen",
+    "title": "La Shield SPF 50 Matte Sunscreen Gel",
+    "price": 349,
+    "specs": "SPF 50, matte finish, oil-free, fragrance-free, water resistant",
+    "reviews_summary": "Popular with acne-prone users for its lightweight matte feel. A few reviewers with very dry skin found it drying. Well suited for humid outdoor conditions."
+  },
+  {
+    "id": "sun003",
+    "category": "sunscreen",
+    "title": "Dot & Key Vitamin C Sunscreen SPF 40",
+    "price": 549,
+    "specs": "SPF 40, PA+++, hydrating, contains fragrance, dewy finish",
+    "reviews_summary": "Loved for a glowy finish but several reviewers with oily/acne-prone skin reported breakouts and mentioned it is not fully matte. Contains added fragrance."
+  },
+  {
+    "id": "lap001",
+    "category": "laptop",
+    "title": "Acer Aspire 3 (Ryzen 5, 8GB, 512GB SSD)",
+    "price": 32990,
+    "specs": "AMD Ryzen 5, 8GB RAM, 512GB SSD, 15.6 inch FHD, integrated graphics",
+    "reviews_summary": "Praised as good value for everyday use, browsing, and office work. Several reviewers doing coding note 8GB RAM becomes limiting when running multiple programs or Docker containers. Not suited for heavy gaming or AI workloads."
+  },
+  {
+    "id": "lap002",
+    "category": "laptop",
+    "title": "HP 14 Laptop (Ryzen 5, 16GB, 512GB SSD)",
+    "price": 44990,
+    "specs": "AMD Ryzen 5, 16GB RAM, 512GB SSD, 14 inch FHD, integrated graphics",
+    "reviews_summary": "Reviewers doing programming and light data science work report smooth multitasking thanks to 16GB RAM. Praised for battery life. Some note the integrated graphics limit gaming to older titles."
+  },
+  {
+    "id": "lap003",
+    "category": "laptop",
+    "title": "ASUS Vivobook 15 (i5 13th Gen, 16GB, 512GB SSD)",
+    "price": 52990,
+    "specs": "Intel Core i5 13th Gen, 16GB RAM, 512GB SSD, 15.6 inch FHD, Intel UHD graphics",
+    "reviews_summary": "Well reviewed for coding and AI/ML learning workloads thanks to newer Intel chip and 16GB RAM. A few reviewers wish it had a dedicated GPU for deep learning training."
+  }
+]

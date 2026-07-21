@@ -1,0 +1,26 @@
+[
+  {
+    "category": "laptop",
+    "price": 52990,
+    "title": "ASUS Vivobook 15 (i5 13th Gen, 16GB, 512GB SSD)",
+    "reviews_summary": "Well reviewed for coding and AI/ML learning workloads thanks to newer Intel chip and 16GB RAM. A few reviewers wish it had a dedicated GPU for deep learning training.",
+    "specs": "Intel Core i5 13th Gen, 16GB RAM, 512GB SSD, 15.6 inch FHD, Intel UHD graphics",
+    "relevance_distance": 0.9287554621696472
+  },
+  {
+    "specs": "AMD Ryzen 5, 16GB RAM, 512GB SSD, 14 inch FHD, integrated graphics",
+    "title": "HP 14 Laptop (Ryzen 5, 16GB, 512GB SSD)",
+    "reviews_summary": "Reviewers doing programming and light data science work report smooth multitasking thanks to 16GB RAM. Praised for battery life. Some note the integrated graphics limit gaming to older titles.",
+    "price": 44990,
+    "category": "laptop",
+    "relevance_distance": 1.0066235065460205
+  },
+  {
+    "reviews_summary": "Praised as good value for everyday use, browsing, and office work. Several reviewers doing coding note 8GB RAM becomes limiting when running multiple programs or Docker containers. Not suited for heavy gaming or AI workloads.",
+    "price": 32990,
+    "specs": "AMD Ryzen 5, 8GB RAM, 512GB SSD, 15.6 inch FHD, integrated graphics",
+    "title": "Acer Aspire 3 (Ryzen 5, 8GB, 512GB SSD)",
+    "category": "laptop",
+    "relevance_distance": 1.0349998474121094
+  }
+]

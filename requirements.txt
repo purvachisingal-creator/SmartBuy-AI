@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+groq
+python-dotenv
+chromadb
+sentence-transformers

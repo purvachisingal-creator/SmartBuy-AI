@@ -1,0 +1,12 @@
+{
+  "category": "laptop",
+  "budget_min": null,
+  "budget_max": 100000,
+  "primary_use_case": "gaming",
+  "key_preferences": [
+    "macos",
+    "lightweight",
+    "gaming"
+  ],
+  "notes": ""
+}

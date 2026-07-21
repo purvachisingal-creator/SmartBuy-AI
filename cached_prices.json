@@ -1,0 +1,10 @@
+{
+  "laptop under 50000": {
+    "flipkart": {"title": "Acer Aspire 3 (Ryzen 5, 8GB, 512GB SSD)", "price": 32990, "rating": 3.9},
+    "amazon":   {"title": "HP 14 Laptop (Ryzen 5, 8GB, 512GB SSD)", "price": 34990, "rating": 4.1}
+  },
+  "sunscreen spf 50": {
+    "flipkart": {"title": "Minimalist SPF 50 PA++++ Sunscreen", "price": 399, "rating": 4.3},
+    "amazon":   {"title": "La Shield SPF 50 Matte Sunscreen Gel", "price": 349, "rating": 4.0}
+  }
+}

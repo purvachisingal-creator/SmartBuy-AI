@@ -1,0 +1,69 @@
+[
+  {
+    "category": "laptop",
+    "price": 52990,
+    "title": "ASUS Vivobook 15 (i5 13th Gen, 16GB, 512GB SSD)",
+    "reviews_summary": "Well reviewed for coding and AI/ML learning workloads thanks to newer Intel chip and 16GB RAM. A few reviewers wish it had a dedicated GPU for deep learning training.",
+    "specs": "Intel Core i5 13th Gen, 16GB RAM, 512GB SSD, 15.6 inch FHD, Intel UHD graphics",
+    "relevance_distance": 0.9287554621696472,
+    "analysis": {
+      "pros": [
+        "Newer Intel chip",
+        "16GB RAM",
+        "Lightweight implied by Vivobook name"
+      ],
+      "cons": [
+        "No dedicated GPU",
+        "Only Intel UHD graphics"
+      ],
+      "need_match": "This product may not be sufficient for gaming because it lacks a dedicated GPU. It does not match the user's preference for macOS.",
+      "compatibility_score": 20,
+      "score_reason": "It lacks a dedicated GPU and does not run macOS, which are important for the user's gaming use case and preferences."
+    }
+  },
+  {
+    "specs": "AMD Ryzen 5, 16GB RAM, 512GB SSD, 14 inch FHD, integrated graphics",
+    "title": "HP 14 Laptop (Ryzen 5, 16GB, 512GB SSD)",
+    "reviews_summary": "Reviewers doing programming and light data science work report smooth multitasking thanks to 16GB RAM. Praised for battery life. Some note the integrated graphics limit gaming to older titles.",
+    "price": 44990,
+    "category": "laptop",
+    "relevance_distance": 1.0066235065460205,
+    "analysis": {
+      "pros": [
+        "smooth multitasking",
+        "good battery life",
+        "lightweight"
+      ],
+      "cons": [
+        "integrated graphics limit gaming",
+        "not macOS"
+      ],
+      "need_match": "This product may not be sufficient for gaming because of its integrated graphics, and it does not match the user's preference for macOS.",
+      "compatibility_score": 20,
+      "score_reason": "The product does not meet the user's macOS and gaming requirements."
+    }
+  },
+  {
+    "reviews_summary": "Praised as good value for everyday use, browsing, and office work. Several reviewers doing coding note 8GB RAM becomes limiting when running multiple programs or Docker containers. Not suited for heavy gaming or AI workloads.",
+    "price": 32990,
+    "specs": "AMD Ryzen 5, 8GB RAM, 512GB SSD, 15.6 inch FHD, integrated graphics",
+    "title": "Acer Aspire 3 (Ryzen 5, 8GB, 512GB SSD)",
+    "category": "laptop",
+    "relevance_distance": 1.0349998474121094,
+    "analysis": {
+      "pros": [
+        "good value for everyday use",
+        "suitable for browsing and office work",
+        "512GB SSD for storage"
+      ],
+      "cons": [
+        "8GB RAM becomes limiting for multiple programs",
+        "not suited for heavy gaming",
+        "integrated graphics"
+      ],
+      "need_match": "This product does not satisfy the user's stated use case for gaming due to its integrated graphics and limited RAM. It also does not meet the preference for macOS.",
+      "compatibility_score": 0,
+      "score_reason": "The product does not meet the user's gaming and macOS requirements."
+    }
+  }
+]
